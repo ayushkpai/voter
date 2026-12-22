@@ -14,26 +14,26 @@
           <p class="subtitle">Your opinion matters. Share your experience</p>
           <div id="message" class="message"></div>
           <div class="options">
-            <button class="option red" onclick="vote('Loved It')">
+            <button class="option red" onclick="vote('Good')">
               <span class="left">
                 <span class="emoji">❤️</span>
-                <span>Loved It</span>
+                <span>Good</span>
               </span>
               <span class="arrow">→</span>
             </button>
 
-            <button class="option blue" onclick="vote('Liked It')">
+            <button class="option blue" onclick="vote('OK')">
               <span class="left">
                 <span class="emoji">👍</span>
-                <span>Liked It</span>
+                <span>OK</span>
               </span>
               <span class="arrow">→</span>
             </button>
 
-            <button class="option green" onclick="vote('Tried It')">
+            <button class="option green" onclick="vote('Needs Improvement')">
               <span class="left">
                 <span class="emoji">😊</span>
-                <span>Tried It</span>
+                <span>Needs Improvement</span>
               </span>
               <span class="arrow">→</span>
             </button>
@@ -56,7 +56,7 @@
 
             <div class="result-item">
               <div class="result-top">
-                <span class="result-name">❤️ Loved It</span>
+                <span class="result-name">❤️ Good</span>
                 <span class="result-count">
                   <b id="lovedCount">0</b>
                   <span class="muted">votes</span>
@@ -69,7 +69,7 @@
 
             <div class="result-item">
               <div class="result-top">
-                <span class="result-name">👍 Liked It</span>
+                <span class="result-name">👍 OK</span>
                 <span class="result-count">
                   <b id="likedCount">0</b>
                   <span class="muted">votes</span>
@@ -82,7 +82,7 @@
 
             <div class="result-item">
               <div class="result-top">
-                <span class="result-name">😊 Tried It</span>
+                <span class="result-name">😊 Needs Improvement</span>
                 <span class="result-count">
                   <b id="triedCount">0</b>
                   <span class="muted">votes</span>
@@ -103,9 +103,9 @@
 
     <script>
     let votes = {
-    "Loved It": 0,
-    "Liked It": 0,
-    "Tried It": 0
+    "Good": 0,
+    "OK": 0,
+    "Needs Improvement": 0
     };
 
     function vote(choice) {
@@ -125,9 +125,9 @@
     }
 
     function updateResults() {
-    const loved = votes["Loved It"];
-    const liked = votes["Liked It"];
-    const tried = votes["Tried It"];
+    const loved = votes["Good"];
+    const liked = votes["OK"];
+    const tried = votes["Needs Improvement"];
 
     const total = loved + liked + tried;
 
